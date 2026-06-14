@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>全国大学英语四、六级考试成绩查询</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>全国大学英语四、六级考试</h1>
+            <h2>CET-4/CET-6 成绩查询</h2>
+        </div>
+
+        <div class="card" id="queryCard">
+            <div class="card-header">
+                <span class="icon">📋</span>
+                <span>成绩查询</span>
+            </div>
+            <div class="card-body">
+                <div class="form-group">
+                    <label for="name">姓名</label>
+                    <input type="text" id="nameInput" placeholder="请输入您的姓名">
+                </div>
+                <div class="form-group">
+                    <label for="idCard">身份证号</label>
+                    <input type="text" id="idCard" placeholder="请输入您的身份证号码" maxlength="18">
+                </div>
+                <div class="form-group">
+                    <label for="examType">考试类型</label>
+                    <select id="examType">
+                        <option value="cet4">四级 (CET-4)</option>
+                        <option value="cet6">六级 (CET-6)</option>
+                    </select>
+                </div>
+                <button class="btn" id="queryBtn">查 询</button>
+            </div>
+        </div>
+
+        <div class="card result-card" id="resultCard" style="display: none;">
+            <div class="card-header success">
+                <span class="icon">🎉</span>
+                <span>查询结果</span>
+            </div>
+            <div class="card-body">
+                <div class="result-info">
+                    <div class="info-row">
+                        <span class="label">姓名</span>
+                        <span class="value" id="name">***</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">准考证号</span>
+                        <span class="value" id="examNo">**********</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">身份证号</span>
+                        <span class="value" id="idCardResult">******************</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">考试类型</span>
+                        <span class="value" id="examTypeResult">CET-4</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">考试时间</span>
+                        <span class="value">2026年6月</span>
+                    </div>
+                </div>
+                <div class="score-display">
+                    <div class="score-circle">
+                        <span class="score-value">424</span>
+                        <span class="score-label">总分</span>
+                    </div>
+                </div>
+                <div class="score-details">
+                    <div class="detail-item">
+                        <span class="detail-label">听力</span>
+                        <span class="detail-value">142</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">阅读</span>
+                        <span class="detail-value">150</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">写作</span>
+                        <span class="detail-value">66</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">翻译</span>
+                        <span class="detail-value">66</span>
+                    </div>
+                </div>
+                <div class="pass-message">
+                    <span class="pass-icon">✨</span>
+                    <span>恭喜你，差一分通过</span>
+                </div>
+                <button class="btn btn-secondary" id="backBtn">返回查询</button>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 全国大学英语四、六级考试委员会</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
